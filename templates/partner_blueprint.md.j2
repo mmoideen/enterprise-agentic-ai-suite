@@ -1,0 +1,136 @@
+# GSI Partner Blueprint — Agentic Workflow Cost & Capacity Forecast
+
+> {{ result.generated_note }}
+
+{% set inputs = result.inputs %}
+{% set milestones = [1, 6, 12, 24, 36] | select("le", inputs.horizon_months) | list %}
+## Executive summary
+
+{% set first = result.seat_forecasts[0] %}
+{% set first_measured = first.series | selectattr("scenario", "equalto", "measured") | list %}
+{% if first_measured %}
+- **Cost per automated process: {{ money(first_measured[0].cost_per_process, 4) }}** under the measured cache-hit rate `[measured]`
+{% endif %}
+{% for sf in result.seat_forecasts %}
+{% set measured = sf.series | selectattr("scenario", "equalto", "measured") | list %}
+{% if measured %}
+- Year-1 spend at **{{ big(sf.seats) }} seats**: **{{ money(measured[0].year1_total) }}** with measured caching `[assumption: {{ pct(inputs.growth) }} yearly growth, benchmark run rates]`
+{% endif %}
+{% endfor %}
+{% if result.capacity %}
+{% if result.capacity.selected_tier %}
+- Capacity: **{{ result.capacity.selected_tier }}** covers projected peak demand; the binding dimension is **{{ result.capacity.bottleneck_dimension }}** `[assumption: burst factor {{ inputs.burst_factor }}]`
+{% else %}
+- Capacity: **custom/enterprise tier required** — no configured tier covers projected peak demand `[assumption: burst factor {{ inputs.burst_factor }}]`
+{% endif %}
+{% endif %}
+
+## Measured workload profiles `[measured]`
+
+Averages over the recorded runs parsed for this forecast.
+
+| Workflow | Runs sampled | P_w (prompt tok/run) | O_w (output tok/run) | q_w (API req/run) | Cache hit | Cache write | Mean duration | Mean cost/run |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+{% for p in result.profiles %}
+| {{ p.workflow }} | {{ p.runs_count }} | {{ big(p.mean_prompt_tokens) }} | {{ big(p.mean_output_tokens) }} | {{ "%.1f" | format(p.mean_api_requests) }} | {{ pct(p.cache_hit_fraction) }} | {{ pct(p.cache_write_fraction) }} | {{ "%.2f" | format(p.mean_duration_minutes) }} min | {{ money(p.mean_cost_usd, 4) }} |
+{% endfor %}
+
+## Spend forecast `[assumption: seat-linear volume, {{ pct(inputs.growth) }} yearly growth compounded monthly]`
+
+{% for sf in result.seat_forecasts %}
+### {{ big(sf.seats) }} seats
+
+Run and token volume `[assumption: runs/user/month from benchmarks]`:
+
+| Workflow | Runs, month 1 | Runs, month {{ inputs.analysis_month }} | Tokens, month 1 | Tokens, month {{ inputs.analysis_month }} |
+|---|---:|---:|---:|---:|
+{% for wv in sf.per_workflow %}
+| {{ wv.workflow }} | {{ big(wv.runs_month1) }} | {{ big(wv.runs_analysis_month) }} | {{ big(wv.tokens_month1) }} | {{ big(wv.tokens_analysis_month) }} |
+{% endfor %}
+
+Monthly spend by cache scenario:
+
+| Scenario | Cache hit h | {% for m in milestones %}Month {{ m }} | {% endfor %}Year 1 | {{ inputs.horizon_months }}-month total |
+|---|---:|{% for m in milestones %}---:|{% endfor %}---:|---:|
+{% for s in sf.series %}
+| {{ s.scenario }} | {{ pct(s.h) }} | {% for m in milestones %}{{ money(s.monthly_cost[m - 1]) }} | {% endfor %}{{ money(s.year1_total) }} | {{ money(s.horizon_total) }} |
+{% endfor %}
+
+{% endfor %}
+## Prompt-caching impact
+
+| Seats | {% for s in result.seat_forecasts[0].series %}Year 1, {{ s.scenario }} (h={{ pct(s.h) }}) | {% endfor +%}
+|---:|{% for s in result.seat_forecasts[0].series %}---:|{% endfor +%}
+{% for sf in result.seat_forecasts %}
+| {{ big(sf.seats) }} | {% for s in sf.series %}{{ money(s.year1_total) }} | {% endfor +%}
+{% endfor %}
+
+{% for sf in result.seat_forecasts %}
+- At **{{ big(sf.seats) }} seats**, the measured cache-hit rate saves **{{ money(sf.cache_savings_month12) }} in month 12 alone** versus running with caching disabled `[measured cache rate applied to assumed volume]`.
+{% endfor %}
+{% if result.capacity %}
+
+## Capacity & rate limits `[assumption: burst factor {{ inputs.burst_factor }}, {{ inputs.workdays_per_month }} workdays × {{ inputs.peak_hours_per_day }} peak hours/day]`
+
+{% set cap = result.capacity %}
+Peak demand at analysis month {{ cap.analysis_month }}: **λ_peak = {{ "%.2f" | format(cap.lambda_peak_runs_per_min) }} runs/minute** (burst-adjusted).
+
+| Requirement | Projected need |
+|---|---:|
+| Requests/min (RPM) | {{ big(cap.rpm_required) }} |
+| Input tokens/min (ITPM) | {{ big(cap.itpm_required) }} |
+| Output tokens/min (OTPM) | {{ big(cap.otpm_required) }} |
+
+| Tier | RPM limit | ITPM limit | OTPM limit | Fits? | Headroom |
+|---|---:|---:|---:|:-:|---:|
+{% for tf in cap.tier_fits %}
+| {{ tf.tier }} | {{ big(tf.rpm) }} | {{ big(tf.itpm) }} | {{ big(tf.otpm) }} | {{ "yes" if tf.fits else "no" }} | {% if tf.headroom is not none %}{{ "%.1f" | format(tf.headroom) }}×{% else %}—{% endif %} |
+{% endfor %}
+
+{% if cap.selected_tier %}
+- Selected tier: **{{ cap.selected_tier }}** (lowest tier satisfying all three dimensions)
+{% else %}
+- Selected tier: **custom/enterprise tier required** — no configured tier satisfies all three dimensions
+{% endif %}
+- Bottleneck dimension: **{{ cap.bottleneck_dimension }}** (largest required/limit ratio)
+- Concurrency (Little's law): **L = {{ "%.2f" | format(cap.concurrent_runs_littles_law) }}** concurrent runs at peak
+- Recommended client pool size: **{{ cap.recommended_pool_size }}** (ceil({{ inputs.concurrency_safety }} × L))
+{% endif %}
+{% if inputs.manual_baseline_minutes %}
+
+## Cost per process vs manual baseline
+
+| Workflow | Automated duration `[measured]` | Manual baseline `[assumption]` | Measured cost/run `[measured]` |
+|---|---:|---:|---:|
+{% for p in result.profiles %}
+{% if p.workflow in inputs.manual_baseline_minutes %}
+| {{ p.workflow }} | {{ "%.2f" | format(p.mean_duration_minutes) }} min | {{ inputs.manual_baseline_minutes[p.workflow] }} min | {{ money(p.mean_cost_usd, 4) }} |
+{% endif %}
+{% endfor %}
+
+Manual baselines are illustrative benchmarks, not measurements — see the assumptions appendix.
+{% endif %}
+
+## Assumptions appendix
+
+Every non-measured input below is either an engine default or a CLI flag; measured rows come from the recorded runs.
+
+| # | Name | Value | Provenance | Note |
+|---:|---|---|---|---|
+{% for a in result.assumptions %}
+| {{ loop.index }} | `{{ a.name }}` | {{ a.value }} | {{ a.provenance }} | {{ a.note }} |
+{% endfor %}
+
+## Pricing snapshot
+
+Rates as of **{{ result.pricing_snapshot.as_of }}** — source: {{ result.pricing_snapshot.source }}
+
+| Model | Input $/MTok | Output $/MTok | Cache write 5m $/MTok | Cache read $/MTok |
+|---|---:|---:|---:|---:|
+{% for model, mp in result.pricing_snapshot.models.items() %}
+| {{ model }} | {{ mp.input }} | {{ mp.output }} | {{ mp.cache_write_5m }} | {{ mp.cache_read }} |
+{% endfor %}
+
+---
+
+*Independent portfolio project — not affiliated with, endorsed by, or connected to Workday, Inc. All underlying data is synthetic and all figures are illustrative; each is tagged `[measured]` (from recorded runs) or `[assumption]` (default or flag). Not financial guidance.*

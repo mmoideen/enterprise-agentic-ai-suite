@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-01-01",
+  "source": "frozen test fixture",
+  "tiers": [
+    { "tier": "tier1", "rpm": 50, "itpm": 30000, "otpm": 8000 },
+    { "tier": "tier2", "rpm": 1000, "itpm": 450000, "otpm": 90000 },
+    { "tier": "tier3", "rpm": 2000, "itpm": 800000, "otpm": 160000 },
+    { "tier": "tier4", "rpm": 4000, "itpm": 2000000, "otpm": 400000 }
+  ]
+}

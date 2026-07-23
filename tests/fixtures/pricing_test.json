@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-01-01",
+  "source": "frozen test fixture",
+  "models": {
+    "claude-sonnet-4-5": {
+      "input": 3.0,
+      "output": 15.0,
+      "cache_write_5m": 3.75,
+      "cache_read": 0.3
+    }
+  }
+}
