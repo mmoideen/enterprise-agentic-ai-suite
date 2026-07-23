@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-07-23",
+  "provenance": "illustrative assumptions — replace with your organization's measured baselines; every figure derived from this file is rendered with an [assumption] tag",
+  "workflows": {
+    "headcount_approval": {
+      "manual_baseline_minutes": 270,
+      "description": "Typical manual headcount + budget approval cycle: HR compensation review, finance budget check, executive sign-off (illustrative)",
+      "runs_per_user_per_month": 2.0
+    }
+  }
+}

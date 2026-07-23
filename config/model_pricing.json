@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-07-23",
+  "source": "https://docs.claude.com/en/docs/about-claude/pricing — verify against the live pricing page before quoting externally",
+  "currency": "USD",
+  "unit": "per_million_tokens",
+  "models": {
+    "claude-sonnet-5": {
+      "input": 3.5,
+      "output": 22.5,
+      "cache_write_5m": 4.375,
+      "cache_read": 0.35,
+      "note": "empirically fitted (least squares, residuals < $0.0004) from measured cost_usd in this repo's recorded runs; verify against the live pricing page"
+    },
+    "claude-sonnet-4-5": {
+      "input": 3.0,
+      "output": 15.0,
+      "cache_write_5m": 3.75,
+      "cache_read": 0.3
+    },
+    "claude-haiku-4-5": {
+      "input": 1.0,
+      "output": 5.0,
+      "cache_write_5m": 1.25,
+      "cache_read": 0.1
+    },
+    "claude-opus-4-5": {
+      "input": 5.0,
+      "output": 25.0,
+      "cache_write_5m": 6.25,
+      "cache_read": 0.5
+    }
+  },
+  "notes": "cache_write_5m = 1.25x input (5-minute TTL). cache_read = 0.1x input. The forecast engine refuses to price a model absent from this table — add an entry matching the model id observed in your recorded runs."
+}

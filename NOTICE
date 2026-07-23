@@ -1,0 +1,11 @@
+Enterprise Agentic AI Platform Suite
+Copyright 2026 Manish Moideen
+
+This is an independent portfolio project. It is not affiliated with,
+endorsed by, or connected to Workday, Inc. All data in this repository
+is synthetic. Entity naming mirrors common HCM/Financials domain
+concepts for realism only; no Workday trademarks, logos, or proprietary
+APIs are used.
+
+Built with the Model Context Protocol Python SDK and the Anthropic
+Claude Agent SDK.
