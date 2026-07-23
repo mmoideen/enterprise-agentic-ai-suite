@@ -1,0 +1,181 @@
+{
+  "run_id": "run_20260723_221618",
+  "trace_id": "b79a900ba93a4de68d79f96e2549662b",
+  "goal": "Hire a Staff Software Engineer in Q3 for $190,000 in Mobile Engineering",
+  "workflow": "headcount_approval",
+  "phase": "failed",
+  "task": {
+    "task_id": "task_854a7946cf74",
+    "context_id": "run_20260723_221618",
+    "state": "failed",
+    "status_message": null,
+    "history": [
+      {
+        "message_id": "msg_df582e1a2e83",
+        "task_id": "task_854a7946cf74",
+        "context_id": "run_20260723_221618",
+        "role": "user",
+        "parts": [
+          {
+            "kind": "text",
+            "text": "Hire a Staff Software Engineer in Q3 for $190,000 in Mobile Engineering"
+          }
+        ],
+        "ts": "2026-07-23T22:16:19.016470Z"
+      },
+      {
+        "message_id": "msg_03294c906bdc",
+        "task_id": "task_854a7946cf74",
+        "context_id": "run_20260723_221618",
+        "role": "user",
+        "parts": [
+          {
+            "kind": "data",
+            "schema_name": "HeadcountRequest",
+            "data": {
+              "job_profile": "Staff Software Engineer",
+              "management_level": "IC5",
+              "cost_center_id": "CC-4200",
+              "fiscal_quarter": "FY26-Q3",
+              "target_comp": "190000",
+              "justification": "The goal requests hiring a Staff Software Engineer in Mobile Engineering for Q3 at a target compensation of $190,000."
+            }
+          }
+        ],
+        "ts": "2026-07-23T22:16:23.301150Z"
+      },
+      {
+        "message_id": "msg_9fd3587f7317",
+        "task_id": "task_854a7946cf74",
+        "context_id": "run_20260723_221618",
+        "role": "user",
+        "parts": [
+          {
+            "kind": "data",
+            "schema_name": "HeadcountRequest",
+            "data": {
+              "job_profile": "Staff Software Engineer",
+              "management_level": "IC5",
+              "cost_center_id": "CC-4200",
+              "fiscal_quarter": "FY26-Q3",
+              "target_comp": "190000",
+              "justification": "The goal requests hiring a Staff Software Engineer in Mobile Engineering for Q3 at a target compensation of $190,000."
+            }
+          },
+          {
+            "kind": "data",
+            "schema_name": "HRFindings",
+            "data": {
+              "level_valid": true,
+              "comp_within_band": true,
+              "grade_id": "SWE-IC5",
+              "band_min": "165000",
+              "band_mid": "195000",
+              "band_max": "225000",
+              "flags": [],
+              "summary": "The requested IC5 Staff Software Engineer level is valid and the target compensation of 190000 falls within the published band of 165000-225000."
+            }
+          }
+        ],
+        "ts": "2026-07-23T22:16:28.261461Z"
+      }
+    ],
+    "artifacts": [
+      {
+        "artifact_id": "art_c6b157501f00",
+        "name": "orchestrator_result",
+        "description": null,
+        "parts": [
+          {
+            "kind": "data",
+            "schema_name": "HeadcountRequest",
+            "data": {
+              "job_profile": "Staff Software Engineer",
+              "management_level": "IC5",
+              "cost_center_id": "CC-4200",
+              "fiscal_quarter": "FY26-Q3",
+              "target_comp": "190000",
+              "justification": "The goal requests hiring a Staff Software Engineer in Mobile Engineering for Q3 at a target compensation of $190,000."
+            }
+          }
+        ]
+      },
+      {
+        "artifact_id": "art_3d41003d14de",
+        "name": "hr_specialist_result",
+        "description": null,
+        "parts": [
+          {
+            "kind": "data",
+            "schema_name": "HRFindings",
+            "data": {
+              "level_valid": true,
+              "comp_within_band": true,
+              "grade_id": "SWE-IC5",
+              "band_min": "165000",
+              "band_mid": "195000",
+              "band_max": "225000",
+              "flags": [],
+              "summary": "The requested IC5 Staff Software Engineer level is valid and the target compensation of 190000 falls within the published band of 165000-225000."
+            }
+          }
+        ]
+      },
+      {
+        "artifact_id": "art_f4ef8d6dab8e",
+        "name": "finance_specialist_result",
+        "description": null,
+        "parts": [
+          {
+            "kind": "data",
+            "schema_name": "FinanceFindings",
+            "data": {
+              "budget_available": false,
+              "remaining_budget": "50000",
+              "variance_pct": -5.6,
+              "projected_impact": "190000",
+              "flags": [
+                "finance: insufficient remaining budget"
+              ],
+              "summary": "The remaining budget of 50000 in CC-4200 for FY26-Q3 is insufficient to cover the target compensation of 190000 for this hire."
+            }
+          }
+        ]
+      }
+    ],
+    "created_at": "2026-07-23T22:16:19.016113Z",
+    "updated_at": "2026-07-23T22:19:18.808362Z"
+  },
+  "created_at": "2026-07-23T22:16:19.016Z",
+  "updated_at": "2026-07-23T22:19:18.808Z",
+  "headcount_request": {
+    "job_profile": "Staff Software Engineer",
+    "management_level": "IC5",
+    "cost_center_id": "CC-4200",
+    "fiscal_quarter": "FY26-Q3",
+    "target_comp": "190000",
+    "justification": "The goal requests hiring a Staff Software Engineer in Mobile Engineering for Q3 at a target compensation of $190,000."
+  },
+  "hr_findings": {
+    "level_valid": true,
+    "comp_within_band": true,
+    "grade_id": "SWE-IC5",
+    "band_min": "165000",
+    "band_mid": "195000",
+    "band_max": "225000",
+    "flags": [],
+    "summary": "The requested IC5 Staff Software Engineer level is valid and the target compensation of 190000 falls within the published band of 165000-225000."
+  },
+  "finance_findings": {
+    "budget_available": false,
+    "remaining_budget": "50000",
+    "variance_pct": -5.6,
+    "projected_impact": "190000",
+    "flags": [
+      "finance: insufficient remaining budget"
+    ],
+    "summary": "The remaining budget of 50000 in CC-4200 for FY26-Q3 is insufficient to cover the target compensation of 190000 for this hire."
+  },
+  "receipt": null,
+  "failure_reason": "denied: CC-4200 has only 50k remaining for FY26-Q3; revisit in Q4 planning."
+}
