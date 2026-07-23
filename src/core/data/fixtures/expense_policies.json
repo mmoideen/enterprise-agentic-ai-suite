@@ -1,0 +1,30 @@
+[
+  {
+    "category": "travel",
+    "per_item_limit": 450,
+    "per_report_limit": 4000,
+    "policy_id": "EXP-TRAVEL",
+    "receipt_required_above": 25
+  },
+  {
+    "category": "meals",
+    "per_item_limit": 75,
+    "per_report_limit": 500,
+    "policy_id": "EXP-MEALS",
+    "receipt_required_above": 25
+  },
+  {
+    "category": "equipment",
+    "per_item_limit": 2500,
+    "per_report_limit": 3500,
+    "policy_id": "EXP-EQUIPMENT",
+    "receipt_required_above": 50
+  },
+  {
+    "category": "software",
+    "per_item_limit": 1200,
+    "per_report_limit": 2400,
+    "policy_id": "EXP-SOFTWARE",
+    "receipt_required_above": 0
+  }
+]

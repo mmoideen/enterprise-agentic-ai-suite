@@ -1,0 +1,186 @@
+[
+  {
+    "band_max": 115000,
+    "band_mid": 105000,
+    "band_min": 95000,
+    "grade_id": "SWE-IC1",
+    "job_profile_family": "Software Engineering",
+    "management_level": "IC1"
+  },
+  {
+    "band_max": 135000,
+    "band_mid": 122500,
+    "band_min": 110000,
+    "grade_id": "SWE-IC2",
+    "job_profile_family": "Software Engineering",
+    "management_level": "IC2"
+  },
+  {
+    "band_max": 160000,
+    "band_mid": 145000,
+    "band_min": 130000,
+    "grade_id": "SWE-IC3",
+    "job_profile_family": "Software Engineering",
+    "management_level": "IC3"
+  },
+  {
+    "band_max": 190000,
+    "band_mid": 170000,
+    "band_min": 150000,
+    "grade_id": "SWE-IC4",
+    "job_profile_family": "Software Engineering",
+    "management_level": "IC4"
+  },
+  {
+    "band_max": 225000,
+    "band_mid": 195000,
+    "band_min": 165000,
+    "grade_id": "SWE-IC5",
+    "job_profile_family": "Software Engineering",
+    "management_level": "IC5"
+  },
+  {
+    "band_max": 270000,
+    "band_mid": 235000,
+    "band_min": 200000,
+    "grade_id": "SWE-IC6",
+    "job_profile_family": "Software Engineering",
+    "management_level": "IC6"
+  },
+  {
+    "band_max": 220000,
+    "band_mid": 197500,
+    "band_min": 175000,
+    "grade_id": "SWE-M4",
+    "job_profile_family": "Software Engineering",
+    "management_level": "M4"
+  },
+  {
+    "band_max": 275000,
+    "band_mid": 240000,
+    "band_min": 205000,
+    "grade_id": "SWE-M5",
+    "job_profile_family": "Software Engineering",
+    "management_level": "M5"
+  },
+  {
+    "band_max": 130000,
+    "band_mid": 117500,
+    "band_min": 105000,
+    "grade_id": "DATA-IC2",
+    "job_profile_family": "Data",
+    "management_level": "IC2"
+  },
+  {
+    "band_max": 155000,
+    "band_mid": 140000,
+    "band_min": 125000,
+    "grade_id": "DATA-IC3",
+    "job_profile_family": "Data",
+    "management_level": "IC3"
+  },
+  {
+    "band_max": 185000,
+    "band_mid": 165000,
+    "band_min": 145000,
+    "grade_id": "DATA-IC4",
+    "job_profile_family": "Data",
+    "management_level": "IC4"
+  },
+  {
+    "band_max": 215000,
+    "band_mid": 187500,
+    "band_min": 160000,
+    "grade_id": "DATA-IC5",
+    "job_profile_family": "Data",
+    "management_level": "IC5"
+  },
+  {
+    "band_max": 95000,
+    "band_mid": 85000,
+    "band_min": 75000,
+    "grade_id": "FIN-IC2",
+    "job_profile_family": "Finance",
+    "management_level": "IC2"
+  },
+  {
+    "band_max": 115000,
+    "band_mid": 102500,
+    "band_min": 90000,
+    "grade_id": "FIN-IC3",
+    "job_profile_family": "Finance",
+    "management_level": "IC3"
+  },
+  {
+    "band_max": 140000,
+    "band_mid": 125000,
+    "band_min": 110000,
+    "grade_id": "FIN-IC4",
+    "job_profile_family": "Finance",
+    "management_level": "IC4"
+  },
+  {
+    "band_max": 90000,
+    "band_mid": 80000,
+    "band_min": 70000,
+    "grade_id": "HR-IC2",
+    "job_profile_family": "Human Resources",
+    "management_level": "IC2"
+  },
+  {
+    "band_max": 110000,
+    "band_mid": 97500,
+    "band_min": 85000,
+    "grade_id": "HR-IC3",
+    "job_profile_family": "Human Resources",
+    "management_level": "IC3"
+  },
+  {
+    "band_max": 135000,
+    "band_mid": 120000,
+    "band_min": 105000,
+    "grade_id": "HR-IC4",
+    "job_profile_family": "Human Resources",
+    "management_level": "IC4"
+  },
+  {
+    "band_max": 85000,
+    "band_mid": 75000,
+    "band_min": 65000,
+    "grade_id": "SLS-IC2",
+    "job_profile_family": "Sales",
+    "management_level": "IC2"
+  },
+  {
+    "band_max": 105000,
+    "band_mid": 92500,
+    "band_min": 80000,
+    "grade_id": "SLS-IC3",
+    "job_profile_family": "Sales",
+    "management_level": "IC3"
+  },
+  {
+    "band_max": 130000,
+    "band_mid": 115000,
+    "band_min": 100000,
+    "grade_id": "SLS-IC4",
+    "job_profile_family": "Sales",
+    "management_level": "IC4"
+  },
+  {
+    "band_max": 380000,
+    "band_mid": 330000,
+    "band_min": 280000,
+    "grade_id": "EXEC-M6",
+    "job_profile_family": "Executive",
+    "management_level": "M6"
+  },
+  {
+    "band_max": 620000,
+    "band_mid": 520000,
+    "band_min": 420000,
+    "grade_id": "EXEC-E8",
+    "job_profile_family": "Executive",
+    "management_level": "E8"
+  }
+]

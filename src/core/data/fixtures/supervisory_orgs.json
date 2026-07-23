@@ -1,0 +1,126 @@
+[
+  {
+    "manager_worker_id": "EMP-1001",
+    "member_worker_ids": [
+      "EMP-1004",
+      "EMP-1005",
+      "EMP-1006",
+      "EMP-1007"
+    ],
+    "name": "Executive Leadership",
+    "org_id": "ORG-1000",
+    "parent_org_id": null
+  },
+  {
+    "manager_worker_id": "EMP-1004",
+    "member_worker_ids": [
+      "EMP-1008",
+      "EMP-1009",
+      "EMP-1010"
+    ],
+    "name": "Engineering",
+    "org_id": "ORG-2000",
+    "parent_org_id": "ORG-1000"
+  },
+  {
+    "manager_worker_id": "EMP-1008",
+    "member_worker_ids": [
+      "EMP-1011",
+      "EMP-1012",
+      "EMP-1013",
+      "EMP-1014",
+      "EMP-1015",
+      "EMP-1016",
+      "EMP-1017",
+      "EMP-1018",
+      "EMP-1019",
+      "EMP-1020",
+      "EMP-1021",
+      "EMP-1022",
+      "EMP-1023",
+      "EMP-1024",
+      "EMP-1025",
+      "EMP-1026",
+      "EMP-1027",
+      "EMP-1028",
+      "EMP-1029",
+      "EMP-1030",
+      "EMP-1031",
+      "EMP-1032",
+      "EMP-1033",
+      "EMP-1034",
+      "EMP-1035"
+    ],
+    "name": "Platform Engineering",
+    "org_id": "ORG-2100",
+    "parent_org_id": "ORG-2000"
+  },
+  {
+    "manager_worker_id": "EMP-1009",
+    "member_worker_ids": [
+      "EMP-1036",
+      "EMP-1037",
+      "EMP-1038",
+      "EMP-1039",
+      "EMP-1040",
+      "EMP-1041",
+      "EMP-1042",
+      "EMP-1043",
+      "EMP-1044",
+      "EMP-1045",
+      "EMP-1046",
+      "EMP-1047",
+      "EMP-1048",
+      "EMP-1049",
+      "EMP-1050",
+      "EMP-1051",
+      "EMP-1052"
+    ],
+    "name": "Mobile Engineering",
+    "org_id": "ORG-2200",
+    "parent_org_id": "ORG-2000"
+  },
+  {
+    "manager_worker_id": "EMP-1010",
+    "member_worker_ids": [
+      "EMP-1053",
+      "EMP-1054",
+      "EMP-1055",
+      "EMP-1056"
+    ],
+    "name": "Data Platforms",
+    "org_id": "ORG-2300",
+    "parent_org_id": "ORG-2000"
+  },
+  {
+    "manager_worker_id": "EMP-1005",
+    "member_worker_ids": [
+      "EMP-1003",
+      "EMP-1057"
+    ],
+    "name": "Finance",
+    "org_id": "ORG-3000",
+    "parent_org_id": "ORG-1000"
+  },
+  {
+    "manager_worker_id": "EMP-1006",
+    "member_worker_ids": [
+      "EMP-1002",
+      "EMP-1058"
+    ],
+    "name": "People",
+    "org_id": "ORG-4000",
+    "parent_org_id": "ORG-1000"
+  },
+  {
+    "manager_worker_id": "EMP-1007",
+    "member_worker_ids": [
+      "EMP-1059",
+      "EMP-1060",
+      "EMP-1061"
+    ],
+    "name": "Sales",
+    "org_id": "ORG-5000",
+    "parent_org_id": "ORG-1000"
+  }
+]

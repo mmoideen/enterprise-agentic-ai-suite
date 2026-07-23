@@ -1,0 +1,38 @@
+[
+  {
+    "cost_center_id": "CC-4100",
+    "department": "Engineering",
+    "name": "Platform Engineering",
+    "region": "North America"
+  },
+  {
+    "cost_center_id": "CC-4200",
+    "department": "Engineering",
+    "name": "Mobile Engineering",
+    "region": "North America"
+  },
+  {
+    "cost_center_id": "CC-4300",
+    "department": "Engineering",
+    "name": "Data Platforms",
+    "region": "EMEA"
+  },
+  {
+    "cost_center_id": "CC-5100",
+    "department": "Finance",
+    "name": "Corporate Finance",
+    "region": "North America"
+  },
+  {
+    "cost_center_id": "CC-6100",
+    "department": "Human Resources",
+    "name": "People Operations",
+    "region": "North America"
+  },
+  {
+    "cost_center_id": "CC-7100",
+    "department": "Sales",
+    "name": "Field Sales",
+    "region": "North America"
+  }
+]

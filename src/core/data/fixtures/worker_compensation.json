@@ -1,0 +1,429 @@
+[
+  {
+    "base_salary": 486000,
+    "bonus_target_pct": 0.5,
+    "equity_annual": 534000,
+    "grade_id": "EXEC-E8",
+    "worker_id": "EMP-1001"
+  },
+  {
+    "base_salary": 115000,
+    "bonus_target_pct": 0.1,
+    "equity_annual": 22000,
+    "grade_id": "HR-IC4",
+    "worker_id": "EMP-1002"
+  },
+  {
+    "base_salary": 98000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 17000,
+    "grade_id": "FIN-IC3",
+    "worker_id": "EMP-1003"
+  },
+  {
+    "base_salary": 308000,
+    "bonus_target_pct": 0.25,
+    "equity_annual": 152000,
+    "grade_id": "EXEC-M6",
+    "worker_id": "EMP-1004"
+  },
+  {
+    "base_salary": 333000,
+    "bonus_target_pct": 0.25,
+    "equity_annual": 123000,
+    "grade_id": "EXEC-M6",
+    "worker_id": "EMP-1005"
+  },
+  {
+    "base_salary": 369000,
+    "bonus_target_pct": 0.25,
+    "equity_annual": 126000,
+    "grade_id": "EXEC-M6",
+    "worker_id": "EMP-1006"
+  },
+  {
+    "base_salary": 298000,
+    "bonus_target_pct": 0.25,
+    "equity_annual": 159000,
+    "grade_id": "EXEC-M6",
+    "worker_id": "EMP-1007"
+  },
+  {
+    "base_salary": 249000,
+    "bonus_target_pct": 0.18,
+    "equity_annual": 71000,
+    "grade_id": "SWE-M5",
+    "worker_id": "EMP-1008"
+  },
+  {
+    "base_salary": 192000,
+    "bonus_target_pct": 0.15,
+    "equity_annual": 38000,
+    "grade_id": "SWE-M4",
+    "worker_id": "EMP-1009"
+  },
+  {
+    "base_salary": 215000,
+    "bonus_target_pct": 0.15,
+    "equity_annual": 33000,
+    "grade_id": "SWE-M4",
+    "worker_id": "EMP-1010"
+  },
+  {
+    "base_salary": 167000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 46000,
+    "grade_id": "SWE-IC5",
+    "worker_id": "EMP-1011"
+  },
+  {
+    "base_salary": 161000,
+    "bonus_target_pct": 0.1,
+    "equity_annual": 31000,
+    "grade_id": "SWE-IC4",
+    "worker_id": "EMP-1012"
+  },
+  {
+    "base_salary": 159000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 16000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1013"
+  },
+  {
+    "base_salary": 135000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 15000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1014"
+  },
+  {
+    "base_salary": 134000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 5000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1015"
+  },
+  {
+    "base_salary": 98000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 3000,
+    "grade_id": "SWE-IC1",
+    "worker_id": "EMP-1016"
+  },
+  {
+    "base_salary": 180000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 58000,
+    "grade_id": "SWE-IC5",
+    "worker_id": "EMP-1017"
+  },
+  {
+    "base_salary": 216000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 41000,
+    "grade_id": "SWE-IC5",
+    "worker_id": "EMP-1018"
+  },
+  {
+    "base_salary": 131000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 8000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1019"
+  },
+  {
+    "base_salary": 232000,
+    "bonus_target_pct": 0.15,
+    "equity_annual": 62000,
+    "grade_id": "SWE-IC6",
+    "worker_id": "EMP-1020"
+  },
+  {
+    "base_salary": 125000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 10000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1021"
+  },
+  {
+    "base_salary": 133000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 5000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1022"
+  },
+  {
+    "base_salary": 114000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 9000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1023"
+  },
+  {
+    "base_salary": 112000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 10000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1024"
+  },
+  {
+    "base_salary": 125000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 6000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1025"
+  },
+  {
+    "base_salary": 151000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 10000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1026"
+  },
+  {
+    "base_salary": 156000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 19000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1027"
+  },
+  {
+    "base_salary": 191000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 36000,
+    "grade_id": "SWE-IC5",
+    "worker_id": "EMP-1028"
+  },
+  {
+    "base_salary": 147000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 19000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1029"
+  },
+  {
+    "base_salary": 158000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 16000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1030"
+  },
+  {
+    "base_salary": 113000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 10000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1031"
+  },
+  {
+    "base_salary": 160000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 10000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1032"
+  },
+  {
+    "base_salary": 160000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 17000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1033"
+  },
+  {
+    "base_salary": 157000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 18000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1034"
+  },
+  {
+    "base_salary": 210000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 45000,
+    "grade_id": "SWE-IC5",
+    "worker_id": "EMP-1035"
+  },
+  {
+    "base_salary": 103000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 0,
+    "grade_id": "SWE-IC1",
+    "worker_id": "EMP-1036"
+  },
+  {
+    "base_salary": 118000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 9000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1037"
+  },
+  {
+    "base_salary": 135000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 14000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1038"
+  },
+  {
+    "base_salary": 176000,
+    "bonus_target_pct": 0.1,
+    "equity_annual": 30000,
+    "grade_id": "SWE-IC4",
+    "worker_id": "EMP-1039"
+  },
+  {
+    "base_salary": 158000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 17000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1040"
+  },
+  {
+    "base_salary": 175000,
+    "bonus_target_pct": 0.1,
+    "equity_annual": 21000,
+    "grade_id": "SWE-IC4",
+    "worker_id": "EMP-1041"
+  },
+  {
+    "base_salary": 150000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 17000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1042"
+  },
+  {
+    "base_salary": 141000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 19000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1043"
+  },
+  {
+    "base_salary": 146000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 20000,
+    "grade_id": "SWE-IC3",
+    "worker_id": "EMP-1044"
+  },
+  {
+    "base_salary": 110000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 9000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1045"
+  },
+  {
+    "base_salary": 98000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 0,
+    "grade_id": "SWE-IC1",
+    "worker_id": "EMP-1046"
+  },
+  {
+    "base_salary": 150000,
+    "bonus_target_pct": 0.1,
+    "equity_annual": 20000,
+    "grade_id": "SWE-IC4",
+    "worker_id": "EMP-1047"
+  },
+  {
+    "base_salary": 111000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 7000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1048"
+  },
+  {
+    "base_salary": 113000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 7000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1049"
+  },
+  {
+    "base_salary": 117000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 5000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1050"
+  },
+  {
+    "base_salary": 123000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 8000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1051"
+  },
+  {
+    "base_salary": 115000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 6000,
+    "grade_id": "SWE-IC2",
+    "worker_id": "EMP-1052"
+  },
+  {
+    "base_salary": 154000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 11000,
+    "grade_id": "DATA-IC3",
+    "worker_id": "EMP-1053"
+  },
+  {
+    "base_salary": 188000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 57000,
+    "grade_id": "DATA-IC5",
+    "worker_id": "EMP-1054"
+  },
+  {
+    "base_salary": 151000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 16000,
+    "grade_id": "DATA-IC3",
+    "worker_id": "EMP-1055"
+  },
+  {
+    "base_salary": 181000,
+    "bonus_target_pct": 0.12,
+    "equity_annual": 48000,
+    "grade_id": "DATA-IC5",
+    "worker_id": "EMP-1056"
+  },
+  {
+    "base_salary": 75000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 9000,
+    "grade_id": "FIN-IC2",
+    "worker_id": "EMP-1057"
+  },
+  {
+    "base_salary": 76000,
+    "bonus_target_pct": 0.05,
+    "equity_annual": 7000,
+    "grade_id": "HR-IC2",
+    "worker_id": "EMP-1058"
+  },
+  {
+    "base_salary": 80000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 14000,
+    "grade_id": "SLS-IC3",
+    "worker_id": "EMP-1059"
+  },
+  {
+    "base_salary": 87000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 12000,
+    "grade_id": "SLS-IC3",
+    "worker_id": "EMP-1060"
+  },
+  {
+    "base_salary": 99000,
+    "bonus_target_pct": 0.08,
+    "equity_annual": 18000,
+    "grade_id": "SLS-IC3",
+    "worker_id": "EMP-1061"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "actuals": 2153000,
+    "budget": 2316000,
+    "committed": 92000,
+    "cost_center_id": "CC-4100",
+    "fiscal_quarter": "FY26-Q1",
+    "headcount_actual": 25,
+    "headcount_budget": 30
+  },
+  {
+    "actuals": 2253000,
+    "budget": 2347000,
+    "committed": 46000,
+    "cost_center_id": "CC-4100",
+    "fiscal_quarter": "FY26-Q2",
+    "headcount_actual": 27,
+    "headcount_budget": 30
+  },
+  {
+    "actuals": 1150000,
+    "budget": 2400000,
+    "committed": 600000,
+    "cost_center_id": "CC-4100",
+    "fiscal_quarter": "FY26-Q3",
+    "headcount_actual": 27,
+    "headcount_budget": 30
+  },
+  {
+    "actuals": 146000,
+    "budget": 2434000,
+    "committed": 681000,
+    "cost_center_id": "CC-4100",
+    "fiscal_quarter": "FY26-Q4",
+    "headcount_actual": 27,
+    "headcount_budget": 30
+  },
+  {
+    "actuals": 772000,
+    "budget": 868000,
+    "committed": 8000,
+    "cost_center_id": "CC-4200",
+    "fiscal_quarter": "FY26-Q1",
+    "headcount_actual": 18,
+    "headcount_budget": 18
+  },
+  {
+    "actuals": 801000,
+    "budget": 871000,
+    "committed": 26000,
+    "cost_center_id": "CC-4200",
+    "fiscal_quarter": "FY26-Q2",
+    "headcount_actual": 18,
+    "headcount_budget": 18
+  },
+  {
+    "actuals": 700000,
+    "budget": 900000,
+    "committed": 150000,
+    "cost_center_id": "CC-4200",
+    "fiscal_quarter": "FY26-Q3",
+    "headcount_actual": 18,
+    "headcount_budget": 18
+  },
+  {
+    "actuals": 64000,
+    "budget": 917000,
+    "committed": 256000,
+    "cost_center_id": "CC-4200",
+    "fiscal_quarter": "FY26-Q4",
+    "headcount_actual": 18,
+    "headcount_budget": 18
+  },
+  {
+    "actuals": 654000,
+    "budget": 744000,
+    "committed": 14000,
+    "cost_center_id": "CC-4300",
+    "fiscal_quarter": "FY26-Q1",
+    "headcount_actual": 4,
+    "headcount_budget": 6
+  },
+  {
+    "actuals": 682000,
+    "budget": 776000,
+    "committed": 15000,
+    "cost_center_id": "CC-4300",
+    "fiscal_quarter": "FY26-Q2",
+    "headcount_actual": 4,
+    "headcount_budget": 6
+  },
+  {
+    "actuals": 471000,
+    "budget": 785000,
+    "committed": 149000,
+    "cost_center_id": "CC-4300",
+    "fiscal_quarter": "FY26-Q3",
+    "headcount_actual": 5,
+    "headcount_budget": 6
+  },
+  {
+    "actuals": 32000,
+    "budget": 802000,
+    "committed": 184000,
+    "cost_center_id": "CC-4300",
+    "fiscal_quarter": "FY26-Q4",
+    "headcount_actual": 5,
+    "headcount_budget": 6
+  },
+  {
+    "actuals": 405000,
+    "budget": 451000,
+    "committed": 13000,
+    "cost_center_id": "CC-5100",
+    "fiscal_quarter": "FY26-Q1",
+    "headcount_actual": 2,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 431000,
+    "budget": 454000,
+    "committed": 4000,
+    "cost_center_id": "CC-5100",
+    "fiscal_quarter": "FY26-Q2",
+    "headcount_actual": 3,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 279000,
+    "budget": 474000,
+    "committed": 132000,
+    "cost_center_id": "CC-5100",
+    "fiscal_quarter": "FY26-Q3",
+    "headcount_actual": 4,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 28000,
+    "budget": 479000,
+    "committed": 134000,
+    "cost_center_id": "CC-5100",
+    "fiscal_quarter": "FY26-Q4",
+    "headcount_actual": 4,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 309000,
+    "budget": 329000,
+    "committed": 13000,
+    "cost_center_id": "CC-6100",
+    "fiscal_quarter": "FY26-Q1",
+    "headcount_actual": 3,
+    "headcount_budget": 3
+  },
+  {
+    "actuals": 293000,
+    "budget": 330000,
+    "committed": 13000,
+    "cost_center_id": "CC-6100",
+    "fiscal_quarter": "FY26-Q2",
+    "headcount_actual": 1,
+    "headcount_budget": 3
+  },
+  {
+    "actuals": 156000,
+    "budget": 326000,
+    "committed": 48000,
+    "cost_center_id": "CC-6100",
+    "fiscal_quarter": "FY26-Q3",
+    "headcount_actual": 3,
+    "headcount_budget": 3
+  },
+  {
+    "actuals": 33000,
+    "budget": 336000,
+    "committed": 90000,
+    "cost_center_id": "CC-6100",
+    "fiscal_quarter": "FY26-Q4",
+    "headcount_actual": 3,
+    "headcount_budget": 3
+  },
+  {
+    "actuals": 585000,
+    "budget": 610000,
+    "committed": 6000,
+    "cost_center_id": "CC-7100",
+    "fiscal_quarter": "FY26-Q1",
+    "headcount_actual": 3,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 568000,
+    "budget": 611000,
+    "committed": 6000,
+    "cost_center_id": "CC-7100",
+    "fiscal_quarter": "FY26-Q2",
+    "headcount_actual": 4,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 303000,
+    "budget": 606000,
+    "committed": 96000,
+    "cost_center_id": "CC-7100",
+    "fiscal_quarter": "FY26-Q3",
+    "headcount_actual": 4,
+    "headcount_budget": 5
+  },
+  {
+    "actuals": 43000,
+    "budget": 622000,
+    "committed": 143000,
+    "cost_center_id": "CC-7100",
+    "fiscal_quarter": "FY26-Q4",
+    "headcount_actual": 4,
+    "headcount_budget": 5
+  }
+]
