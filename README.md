@@ -74,7 +74,7 @@ Prerequisite: [uv](https://docs.astral.sh/uv/). Three commands from a fresh clon
 
 ```bash
 make setup      # uv sync + create .env from .env.example
-make test       # full offline suite: 240 tests (2 live-gated tests skip without credentials)
+make test       # full offline suite: 248 tests (2 live-gated tests skip without credentials)
 make forecast   # seat-scaled cost forecast from the committed real-run telemetry
 ```
 
@@ -164,7 +164,7 @@ Global views: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) (module boundaries,
 │   ├── forecast/              # Module 3: pricing, forecast math, capacity, blueprint
 │   └── cli/                   # `suite` console entrypoint
 ├── templates/                 # partner_blueprint.md.j2 (StrictUndefined)
-└── tests/                     # 235 offline tests + 2 live-gated smoke tests
+└── tests/                     # 248 offline tests + 2 live-gated smoke tests
 ```
 
 Runtime output (demo runs, generated forecasts) is written under `runs/`, which is gitignored — the curated copies live in `data/sample_runs/` and `examples/`.
